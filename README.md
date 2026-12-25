@@ -1,3 +1,4 @@
+Attention: Work in Progress / Under Revision - Solar_Powered_Elevator_Technical_Report_V2.pdf contains preliminary calculations and will be revised soon.
 # Solar-Powered Elevator System
 This repository contains the technical documentation and simulation reports for a 20 kW solar photovoltaic elevator system equipped with a Battery Energy Storage System (BESS) and Emergency Rescue System (ERS).
 
